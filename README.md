@@ -17,8 +17,7 @@
 
 ## 📸 Preview
 
-![Quiz Preview](https://your-screenshot-url.com)
-> *(Replace this with a real preview image)*
+<img width="443" height="646" alt="Screenshot 2025-08-02 154400" src="https://github.com/user-attachments/assets/9935b1c7-f6dc-4559-b74f-c49ed1cde5b2" />
 
 ---
 
@@ -36,7 +35,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/buddhibox.git
+git clone https://github.com/Saichandanyadav/BuddhiBox.git
 cd buddhibox
 ````
 
@@ -52,7 +51,7 @@ npm install
 npm run dev
 ```
 
-Then open [http://localhost:5173](http://localhost:5173) in your browser.
+Then open [https://buddhi-box.vercel.app/](https://buddhi-box.vercel.app/) in your browser.
 
 ---
 
