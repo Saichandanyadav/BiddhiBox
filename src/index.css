@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animate-slideUp {
+    @apply animate-[slideUp_0.7s_ease-out];
+  }
+  .animate-fadeInSlow {
+    @apply animate-[fadeIn_1.5s_ease-in];
+  }
+  .animate-slideFade {
+    @apply animate-[slideFade_0.8s_ease];
+  }
+  .animate-pulse-slow {
+    @apply animate-[pulse_2.5s_infinite];
+  }
+  .animate-bounce-slow {
+    @apply animate-[bounce_3s_infinite];
+  }
+  .animate-fadeInList {
+    @apply animate-[fadeIn_2s_ease-in-out];
+  }
+  .animate-slideItem {
+    @apply animate-[slideUp_0.5s_ease-in];
+  }
+
+  @keyframes slideUp {
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideFade {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
